@@ -2,6 +2,14 @@
 
 Aplicativo Android desenvolvido em **React Native com Expo (SDK 58)**, pronto para execução e testes instantâneos via **Expo Go** e compilação de APK independente via **Expo (EAS Build / Local)**, reproduzindo com máxima fidelidade visual e funcional o protótipo de 6 telas projetado no Figma, aprimorado com **Tela de Perfil**, **Automação de Gastos Recorrentes**, **Modo Claro e Escuro**, **Internacionalização (Inglês e Português)** e **Notificações Locais**.
 
+Equipe:
+- Daniel Willian da Silva  (01831927)
+- Emanuelly Araujo Alves de Lima  (01794503)
+- Gabriel Arruda Caricchio  (01824947)
+- Hanna Peixoto Parente de Araujo  (01802318)
+- Ingrid Motta Santos  (01834701)
+- Pedro Henrique José  (01803252)
+
 ---
 
 ## 📱 Telas Desenvolvidas
